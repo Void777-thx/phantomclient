@@ -11584,7 +11584,7 @@ Tab16:AddButton({
     Name = "Painel Admin",
     Description = "Carregar painel administrativo",
     Callback = function()
-        loadstring(game:HttpGet("https://scriptsbinsauth.vercel.app/api/scripts/cd9e3303-ff79-4db6-bfb0-09931f31e6d5/raw"))()
+        loadstring(game:HttpGet("https://scriptsbinsauth.vercel.app/api/scripts/a57de30f-8ea5-4169-be07-b76350b2a91d/raw"))()
         game:GetService("StarterGui"):SetCore("SendNotification", {
             Title = "Painel Admin",
             Text = "Painel administrativo carregado!",
@@ -11592,3 +11592,4 @@ Tab16:AddButton({
         })
     end
 })
+
